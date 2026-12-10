@@ -1,0 +1,33 @@
+﻿<Window x:Class="AutoServiceKP.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Управление автосервисом" Height="600" Width="900" 
+        WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Файл">
+                <MenuItem Header="Выход" Click="ExitMenuItem_Click"/>
+            </MenuItem>
+
+            <MenuItem Header="Справочники">
+                <MenuItem Header="Клиенты" IsEnabled="False"/>
+                <MenuItem Header="Автомобили" IsEnabled="False"/>
+                <MenuItem Header="Работники" IsEnabled="False"/>
+                <MenuItem Header="Запчасти" IsEnabled="False"/>
+            </MenuItem>
+
+            <MenuItem Header="Работа">
+                <MenuItem Header="Заказы" IsEnabled="False"/>
+                <MenuItem Header="Смены" IsEnabled="False"/>
+            </MenuItem>
+
+            <MenuItem Header="Справка">
+                <MenuItem Header="О курсовом проекте..." Click="AboutMenuItem_Click"/>
+            </MenuItem>
+        </Menu>
+        <Grid Background="#F0F0F0">
+            <TextBlock Text="Добро пожаловать в систему управления автосервисом" 
+                       HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="20" Foreground="Gray"/>
+        </Grid>
+    </DockPanel>
+</Window>
